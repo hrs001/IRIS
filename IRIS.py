@@ -42,9 +42,7 @@ plt.scatter(N['petal_length'], N['petal_width'], color='maroon')
 plt.scatter(O['petal_length'],  O['petal_width'],color='pink')
 plt.show()
 
-# ============================
 # Random Forest
-# ============================
 from sklearn.ensemble import RandomForestClassifier
 forest = RandomForestClassifier(
     n_estimators=10,    # Number of trees in the forest
@@ -57,9 +55,8 @@ forest = RandomForestClassifier(
 forest.fit(X_train, y_train)
 
 
-# ============================
-# Evaluation Example (LogReg)
-# ============================
+
+# Evaluation
 y_pred = forest.predict(X_test)
 print("forest Regression Accuracy:", accuracy_score(y_test, y_pred))
 print(classification_report(y_test, y_pred))
